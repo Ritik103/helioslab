@@ -1,0 +1,20 @@
+[project]
+name = "helioslab"
+version = "0.1.0"
+description = "A reproducible lab data & solar analytics workbench (Streamlit + SciPy)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = ["E402", "B023", "B905"]
