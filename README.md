@@ -7,7 +7,7 @@ step you took in the GUI**.
 
 Built with Streamlit, pandas, SciPy, Plotly and Matplotlib.
 
-[![CI](https://github.com/OWNER/helioslab/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/helioslab/actions/workflows/ci.yml)
+[![CI](https://github.com/Ritik103/helioslab/actions/workflows/ci.yml/badge.svg)](https://github.com/Ritik103/helioslab/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -32,7 +32,7 @@ slow to iterate on. HeliosLab gives you both:
 ## Quick start
 
 ```bash
-git clone https://github.com/OWNER/helioslab.git
+git clone https://github.com/Ritik103/helioslab.git
 cd helioslab
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
