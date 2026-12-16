@@ -39,7 +39,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Then click a demo on the Home page. Deep links work too, which is handy in emails or a README:
+
 
 | Link (append to your app URL) | Opens |
 | --- | --- |
